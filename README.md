@@ -1,29 +1,13 @@
-# 박원창 · Backend Developer
+# 박원창 · 백엔드 개발자
 
-Java와 Spring Boot를 중심으로 서비스를 개발하는 백엔드 개발자입니다.  
-문제를 이해하고 설계의 이유와 한계를 설명할 수 있는 코드를 지향합니다.
+Java와 Spring Boot로 백엔드 서비스를 개발합니다. 새로운 기술을 배우고, 하나의 문제를 풀면서 다음 질문을 찾아가는 걸 좋아합니다.
 
-[기술 블로그](https://wonchangpark.github.io/) · [LinkedIn](https://www.linkedin.com/in/%EC%9B%90%EC%B0%BD-%EB%B0%95-247242256/)
+요즘은 여러 작업이 동시에 실행돼도 데이터가 일관되게 유지되는 조건에 관심이 있습니다. 같은 입력이라도 읽고 쓰는 순서를 바꿔 보면 결과가 달라질 수 있어서, 작은 예제를 직접 만들고 테스트로 확인해 보고 있습니다.
 
-## Focus
+다음으로는 하나의 애플리케이션을 여러 서비스로 나누는 과정을 공부하려고 합니다. 조회 기능부터 분리해 보고, 전환 전후에 같은 결과가 나오는지와 문제가 생겼을 때 기존 방식으로 돌아갈 수 있는지 확인할 계획입니다.
 
-- **Backend**: Java · Spring Boot
-- **Engineering**: 데이터 정합성, 성능 개선, 테스트와 운영 자동화
-- **Learning**: 서비스 경계와 분산 시스템 설계
+## Labs
 
-회사에서의 개발 경험과 공개 가능한 프로젝트를 구분해 기록합니다.  
-회사 소스 코드와 내부 자료는 이 GitHub에 공개하지 않습니다.
+- [price-concurrency-lab](https://github.com/wonchangPark/price-concurrency-lab) · SQLite에서 두 작업의 저장 순서를 바꿔 가며 단순 갱신과 버전 조건을 둔 갱신의 결과를 비교했습니다.
 
-## Projects & Writing
-
-| 프로젝트 | 소개 | 구분 |
-| --- | --- | --- |
-| [RE-VERSE](https://github.com/wonchangPark/re-verse) | 메타버스 기반 포토북 프로젝트. 백엔드 팀원으로 참여했습니다. | 과거 팀 프로젝트 |
-| [PLEX](https://github.com/wonchangPark/plex) | 온라인 운동 게임 프로젝트. 백엔드 개발에 참여했습니다. | 과거 팀 프로젝트 · 현재 미운영 |
-| [Technical Blog](https://wonchangpark.github.io/) | 개발 과정과 기술 학습을 정리하는 블로그입니다. | 기술 기록 |
-
-팀 프로젝트의 전체 기능과 개인 기여는 구분해서 소개합니다.
-
-## Practice
-
-[알고리즘 학습 기록](https://github.com/wonchangPark/algorithm) · [solved.ac](https://solved.ac/parkwc0213)
+[LinkedIn](https://www.linkedin.com/in/%EC%9B%90%EC%B0%BD-%EB%B0%95-247242256/)
